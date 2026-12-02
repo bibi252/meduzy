@@ -147,9 +147,13 @@
           <div class="card border-primary mb-6">
             <div class="card-body">
               <h3 class="h4">Co nám pomůže</h3>
-              <p class="card-text fg-2">Čím víc nám napíšete o svém akváriu, tím lépe doporučíme druh, který vám bude
-                sedět. Zajímá nás objem nádrže, typ filtrace, proudění, osvětlení a teplota vody.</p>
-              <p class="card-text fg-2">Pokud ještě nemáte vybráno, napište nám, co od chovu čekáte — poradíme
+              <p class="card-text fg-2">
+                Čím víc nám o svém akváriu napíšete, tím lépe vám doporučíme druh, který vám bude sedět. Zajímá nás
+                objem nádrže, typ filtrace, proudění, osvětlení a teplota vody u mláďat se potřeby mění s
+                růstem, a stabilita podmínek je důležitější než přesná hodnota.
+                Pokud ještě nemáte vybráno, napište nám, co od chovu čekáte jestli chcete spíš klidného pozorovatele,
+                nebo aktivnější druh, a zda hledáte nenáročný start. Poradíme pak i s výbavou od nádrže po krmení.</p>
+              <p class="card-text fg-2">Pokud ještě nemáte vybráno, napište nám, co od chovu čekáte poradíme
                 s výběrem i s výbavou.</p>
               <small class="fg-3">Pole označená * jsou povinná.</small>
             </div>
@@ -215,7 +219,7 @@
           </div>
         </div>
 
-    
+
         <div class="lg:col-8 md:col-6">
           <div class="card border-primary">
             <div class="card-body">
@@ -226,26 +230,30 @@
                     <label for="jmeno" class="form-label">Jméno a příjmení *</label>
                     <input type="text" class="form-control" id="jmeno" name="jmeno" placeholder="Jan Novák"
                       minlength="3" maxlength="80" autocomplete="name" aria-describedby="jmenoError" required>
-                    <small class="fg-danger d-none" id="jmenoError" data-error-for="jmeno">Zadejte jméno a příjmení (alespoň 3 znaky).</small>
+                    <small class="fg-danger d-none" id="jmenoError" data-error-for="jmeno">Zadejte jméno a příjmení
+                      (alespoň 3 znaky).</small>
                   </div>
 
                   <div class="md:col-6">
                     <label for="email" class="form-label">E-mail *</label>
                     <input type="email" class="form-control" id="email" name="email" placeholder="jan@email.cz"
                       autocomplete="email" aria-describedby="emailError" required>
-                    <small class="fg-danger d-none" id="emailError" data-error-for="email">Zadejte platnou e-mailovou adresu.</small>
+                    <small class="fg-danger d-none" id="emailError" data-error-for="email">Zadejte platnou e-mailovou
+                      adresu.</small>
                   </div>
 
                   <div class="md:col-6">
                     <label for="telefon" class="form-label">Telefon *</label>
                     <input type="tel" class="form-control" id="telefon" name="telefon" placeholder="+420 777 123 456"
                       inputmode="tel" autocomplete="tel" aria-describedby="telefonError" required>
-                    <small class="fg-danger d-none" id="telefonError" data-error-for="telefon">Zadejte telefon včetně předvolby (9–15 číslic).</small>
+                    <small class="fg-danger d-none" id="telefonError" data-error-for="telefon">Zadejte telefon včetně
+                      předvolby (9–15 číslic).</small>
                   </div>
 
                   <div class="md:col-6">
                     <label for="preference" class="form-label">Preference *</label>
-                    <select class="form-select" id="preference" name="preference" aria-describedby="preferenceError" required>
+                    <select class="form-select" id="preference" name="preference" aria-describedby="preferenceError"
+                      required>
                       <option value="" selected disabled>Vyberte…</option>
                       <option value="aurelia">Aurelia aurita — mládě</option>
                       <option value="mastigias">Mastigias papua — mládě</option>
@@ -253,7 +261,8 @@
                       <option value="vrh">Plánovaný vrh (čekací listina)</option>
                       <option value="nevim">Nevím, poraďte mi</option>
                     </select>
-                    <small class="fg-danger d-none" id="preferenceError" data-error-for="preference">Vyberte prosím druh.</small>
+                    <small class="fg-danger d-none" id="preferenceError" data-error-for="preference">Vyberte prosím
+                      druh.</small>
                   </div>
 
                   <div class="col-12">
@@ -265,28 +274,32 @@
 
                   <div class="col-12">
                     <label for="akvarium" class="form-label">Jaké máte akvárium? *</label>
-                    <textarea class="form-control" id="akvarium" name="akvarium" rows="3" minlength="10"
-                      maxlength="600" placeholder="Objem, typ filtrace, proudění, osvětlení…"
-                      aria-describedby="akvariumError" required></textarea>
-                    <small class="fg-danger d-none" id="akvariumError" data-error-for="akvarium">Napište alespoň objem a typ filtrace (min. 10 znaků).</small>
+                    <textarea class="form-control" id="akvarium" name="akvarium" rows="3" minlength="10" maxlength="600"
+                      placeholder="Objem, typ filtrace, proudění, osvětlení…" aria-describedby="akvariumError"
+                      required></textarea>
+                    <small class="fg-danger d-none" id="akvariumError" data-error-for="akvarium">Napište alespoň objem a
+                      typ filtrace (min. 10 znaků).</small>
                   </div>
 
                   <div class="md:col-6">
                     <label for="zkusenosti" class="form-label">Zkušenosti s chovem *</label>
-                    <select class="form-select" id="zkusenosti" name="zkusenosti" aria-describedby="zkusenostiError" required>
+                    <select class="form-select" id="zkusenosti" name="zkusenosti" aria-describedby="zkusenostiError"
+                      required>
                       <option value="" selected disabled>Vyberte…</option>
                       <option value="zadne">Žádné — začátečník</option>
                       <option value="zakladni">Základní (ryby, korálnatci)</option>
                       <option value="pokrocily">Pokročilé (bezobratlí, medúzy)</option>
                     </select>
-                    <small class="fg-danger d-none" id="zkusenostiError" data-error-for="zkusenosti">Vyberte prosím úroveň zkušeností.</small>
+                    <small class="fg-danger d-none" id="zkusenostiError" data-error-for="zkusenosti">Vyberte prosím
+                      úroveň zkušeností.</small>
                   </div>
 
                   <div class="md:col-6">
                     <label for="teplota" class="form-label">Teplota vody v nádrži *</label>
                     <input type="text" class="form-control" id="teplota" name="teplota" placeholder="např. 24 °C"
                       maxlength="20" aria-describedby="teplotaError" required>
-                    <small class="fg-danger d-none" id="teplotaError" data-error-for="teplota">Zadejte prosím teplotu, např. 24 °C.</small>
+                    <small class="fg-danger d-none" id="teplotaError" data-error-for="teplota">Zadejte prosím teplotu,
+                      např. 24 °C.</small>
                   </div>
 
                   <div class="col-12">
@@ -303,7 +316,8 @@
                         Souhlasím se zpracováním osobních údajů za účelem vyřízení mé poptávky podle <a href="#">zásad
                           ochrany osobních údajů</a>. *
                       </label>
-                      <small class="fg-danger d-none" id="gdpr1Error" data-error-for="gdpr1">Bez tohoto souhlasu nemůžeme poptávku
+                      <small class="fg-danger d-none" id="gdpr1Error" data-error-for="gdpr1">Bez tohoto souhlasu
+                        nemůžeme poptávku
                         vyřídit.</small>
                     </div>
                     <div class="form-check">
@@ -348,17 +362,17 @@
         </div>
 
         <div class="md:col-6">
-          <div class="card h-100 border-primary">
+          <div class="card border-primary">
             <div class="card-body">
-              <h3 class="h4">Mapa</h3>
-              <div class="ratio ratio-16x9">
-                <iframe title="Mapa — Ostrava-Poruba"
-                  src="https://www.openstreetmap.org/export/embed.html?bbox=18.13%2C49.80%2C18.20%2C49.85&amp;layer=mapnik"
-                  loading="lazy"></iframe>
+
+              <div class="ratio ratio-16x13">
+                <iframe class="w-100 h-100" style="border:none" src="https://mapy.com/s/dodufecaho" width="500"
+                  height="280" frameborder="0"></iframe>
               </div>
             </div>
           </div>
         </div>
+
       </div>
     </div>
   </section>
